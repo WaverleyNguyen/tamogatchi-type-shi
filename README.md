@@ -1,0 +1,1 @@
+# tamogatchi-type-shi
